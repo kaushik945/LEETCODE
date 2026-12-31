@@ -294,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0055-jump-game](https://github.com/kaushik945/LEETCODE/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/kaushik945/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0091-decode-ways](https://github.com/kaushik945/LEETCODE/tree/master/0091-decode-ways) |
+| [0095-unique-binary-search-trees-ii](https://github.com/kaushik945/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/kaushik945/LEETCODE/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/kaushik945/LEETCODE/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/kaushik945/LEETCODE/tree/master/0115-distinct-subsequences) |
@@ -619,6 +620,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0077-combinations](https://github.com/kaushik945/LEETCODE/tree/master/0077-combinations) |
 | [0079-word-search](https://github.com/kaushik945/LEETCODE/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/kaushik945/LEETCODE/tree/master/0093-restore-ip-addresses) |
+| [0095-unique-binary-search-trees-ii](https://github.com/kaushik945/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/kaushik945/LEETCODE/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/kaushik945/LEETCODE/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/kaushik945/LEETCODE/tree/master/0212-word-search-ii) |
@@ -635,6 +637,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kaushik945/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/kaushik945/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/kaushik945/LEETCODE/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/kaushik945/LEETCODE/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/kaushik945/LEETCODE/tree/master/0102-binary-tree-level-order-traversal) |
@@ -662,6 +665,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kaushik945/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/kaushik945/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/kaushik945/LEETCODE/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/kaushik945/LEETCODE/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/kaushik945/LEETCODE/tree/master/0102-binary-tree-level-order-traversal) |
@@ -686,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/kaushik945/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/kaushik945/LEETCODE/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/kaushik945/LEETCODE/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kaushik945/LEETCODE/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
