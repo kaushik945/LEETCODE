@@ -224,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0133-clone-graph](https://github.com/kaushik945/LEETCODE/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/kaushik945/LEETCODE/tree/master/0207-course-schedule) |
+| [1791-find-center-of-star-graph](https://github.com/kaushik945/LEETCODE/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/kaushik945/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/kaushik945/LEETCODE/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/kaushik945/LEETCODE/tree/master/3286-find-a-safe-walk-through-a-grid) |
