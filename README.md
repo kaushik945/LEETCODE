@@ -276,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0162-find-peak-element](https://github.com/kaushik945/LEETCODE/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kaushik945/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/kaushik945/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/kaushik945/LEETCODE/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/kaushik945/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kaushik945/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kaushik945/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -832,4 +833,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/kaushik945/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/kaushik945/LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
